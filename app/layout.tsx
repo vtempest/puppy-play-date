@@ -8,7 +8,7 @@ const _geist = Geist({ subsets: ['latin'] })
 const _geistMono = Geist_Mono({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'PawPal - Find Puppy Play Dates',
+  title: 'Puppy Love - Find Puppy Play Dates',
   description: 'Connect your pup with other dogs in your area for fun play dates',
   generator: 'v0.app',
   icons: {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
-    title: 'PawPal',
+    title: 'Puppy Love',
   },
   other: {
     'apple-touch-icon': '/dog-icon.svg',

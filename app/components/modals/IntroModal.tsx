@@ -13,7 +13,7 @@ export function IntroModal({ onGetStarted }: IntroModalProps) {
       <Card className="mx-4 max-w-sm space-y-6 rounded-3xl border-2 border-primary p-8">
         <div className="text-center">
           <div className="mb-4 text-5xl">🐾</div>
-          <h1 className="text-3xl font-bold text-primary">Welcome to PawPal</h1>
+          <h1 className="text-3xl font-bold text-primary">Welcome to Puppy Love</h1>
           <p className="mt-2 text-sm text-muted-foreground">
             The app that helps your dog find their next best friend!
           </p>
