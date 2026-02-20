@@ -16,12 +16,12 @@ export function Header({ currentPage, showFilters, onToggleFilters }: HeaderProp
         <div className="flex items-center gap-2">
           <Image
             src="/dog-icon.svg"
-            alt="PawPal logo"
+            alt="Puppy Love logo"
             width={32}
             height={32}
             className="h-8 w-8"
           />
-          <h1 className="text-2xl font-bold text-primary">PawPal</h1>
+          <h1 className="text-2xl font-bold text-primary">Puppy Love</h1>
         </div>
         <div className="flex items-center gap-4">
           <a href="/pitch.html" className="text-sm font-medium text-primary hover:text-primary/80">
